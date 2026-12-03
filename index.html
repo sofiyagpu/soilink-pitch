@@ -102,10 +102,10 @@ table.cmp { width: 100%; height: 100%; border-collapse: collapse; table-layout: 
 .sol ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.35; color: #3b414b; }
 .sol li::before { content: "✦ "; color: var(--accent); }
 .pts { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 19px; line-height: 1.4; color: #3b414b; } .pts li::before { content: "✦ "; color: var(--accent); }
-.mtr { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mtr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
 .mtr div { background: var(--accent-t); border-radius: 14px; padding: 10px 14px; }
-.mtr b { display: block; font-size: 30px; font-weight: 900; color: var(--accent); letter-spacing: -.02em; line-height: 1.1; }
-.mtr span { font-size: 14px; color: var(--mute); }
+.mtr b { display: block; font-size: 26px; font-weight: 900; color: var(--accent); letter-spacing: -.02em; line-height: 1.1; }
+.mtr span { font-size: 13px; color: var(--mute); }
 .arrow { align-self: center; font-size: 40px; font-weight: 900; color: var(--accent); }
 
 /* Бары R² */
@@ -217,11 +217,13 @@ kbd { font: 700 13px var(--mono); background: #fff; border: 1px solid var(--line
       </ul>
       <div class="mtr">
         <div><b>96%</b><span>состояние почвы ±1 уровень</span></div>
-        <div><b>92%</b><span>точность сигнала «критично»</span></div>
-        <div><b>88%</b><span>отличает проблему от нормы</span></div>
-        <div><b>0,78</b><span>азот, R²</span></div>
+        <div><b>92%</b><span>сигнал «критично»</span></div>
+        <div><b>94%</b><span>pH</span></div>
+        <div><b>81%</b><span>азот</span></div>
+        <div><b>76%</b><span>углерод</span></div>
+        <div><b>72%</b><span>влажность</span></div>
       </div>
-      <p class="sub">Проверка на точках, которых модель не видела. Ни разу не спутала «критично» со «здоровой» почвой.</p>
+      <p class="sub">Точность прогноза = 100% − средняя ошибка. Проверка на точках, которых модель не видела.</p>
     </div>
     <span class="arrow" data-a style="--d:.6s">→</span>
     <div class="card grow" data-a style="--d:.65s; display:flex; flex-direction:column; justify-content:center; gap:14px">
