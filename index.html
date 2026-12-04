@@ -101,6 +101,7 @@ table.cmp { width: 100%; height: 100%; border-collapse: collapse; table-layout: 
 .sol-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .sol ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 18px; line-height: 1.35; color: #3b414b; }
 .sol li::before { content: "✦ "; color: var(--accent); }
+.blue .pts li::before { color: #fff; }
 .pts { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 19px; line-height: 1.4; color: #3b414b; } .pts li::before { content: "✦ "; color: var(--accent); }
 .mtr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
 .mtr div { background: var(--accent-t); border-radius: 14px; padding: 10px 14px; }
@@ -230,6 +231,28 @@ kbd { font: 700 13px var(--mono); background: #fff; border: 1px solid var(--line
         <li>чем и где подкормить</li>
         <li>задачи по зонам в календаре</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4б. Контроль работ -->
+<section class="slide">
+  <div class="head"><span class="caps" data-a style="--d:.05s">Проблема №2 · работа только на бумаге</span><h2 data-a style="--d:.1s">Акт подписан — а полива и посева не было</h2></div>
+  <div class="row" style="flex:1; min-height:0; gap:28px">
+    <div class="card grow" data-a="l" style="--d:.2s; display:flex; flex-direction:column; justify-content:center; padding:20px 36px">
+      <div class="pr"><p class="kpi" style="font-size:46px; width:250px; flex-shrink:0">300 <small>млн ₸</small></p><div><h3>Посевной не было: семена не куплены, поля не засеяны</h3><p class="sub" style="margin-top:4px">Карагандинская обл., АФМ</p></div></div>
+      <div class="pr"><p class="kpi" style="font-size:46px; width:250px; flex-shrink:0">251 <small>млн ₸</small></p><div><h3>«Орошение на бумаге» по фиктивным актам работ</h3><p class="sub" style="margin-top:4px">ЗКО, АФМ, октябрь 2026</p></div></div>
+      <p data-a style="--d:.6s; font-size:22px; font-weight:800; color:var(--red); margin-top:14px">Проверка сейчас — подпись в акте и слово подрядчика</p>
+    </div>
+    <div class="card blue" data-a="r" style="--d:.3s; width:560px; display:flex; flex-direction:column; justify-content:center; gap:22px; padding:40px">
+      <span class="caps" style="color:#fff">Решение SoiLink</span>
+      <h3 style="font-size:30px">Работу подтверждает не подрядчик, а данные</h3>
+      <ul class="pts" style="color:#fff; font-size:20px; gap:12px">
+        <li>Полив → датчик видит скачок влажности <b>24 → 33%</b></li>
+        <li>Подкормка → растёт ЭП почвы</li>
+        <li>Посев → спутник видит рост NDVI</li>
+      </ul>
+      <p class="sub" style="font-size:17px">Нет скачка — задача помечается красным «Датчик не видит полива».</p>
     </div>
   </div>
 </section>
